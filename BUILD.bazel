@@ -15,3 +15,7 @@ define_pineapple()
 load(":target.bzl", "define_anorak61")
 
 define_anorak61()
+
+load(":target.bzl", "define_fps")
+
+define_fps()
